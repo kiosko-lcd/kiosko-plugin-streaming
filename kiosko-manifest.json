@@ -1,0 +1,748 @@
+{
+  "manifest": 1,
+  "id": "streaming",
+  "package": "kiosko-plugin-streaming",
+  "name": {
+    "en": "Streaming",
+    "es": "En directo",
+    "de": "Streaming",
+    "zh-Hans": "直播",
+    "zh-Hant": "直播"
+  },
+  "version": "0.1.0",
+  "description": {
+    "en": "For whoever streams or records, what the camera doesn't show: a big red LIVE or REC readable from across the room, the time on air and the scene, viewers on Twitch and YouTube, how busy the chat is, and how OBS is doing (bitrate, dropped frames, fps, CPU), with an alert when the stream drops. OBS over its built-in WebSocket server, Twitch and YouTube with keys of yours. Only figures: never anything written in a chat.",
+    "es": "Para quien emite o graba, lo que no se ve desde la cámara: un gran EN DIRECTO o GRABANDO en rojo, legible desde el otro lado de la habitación, el tiempo en el aire y la escena, los espectadores en Twitch y YouTube, el ritmo del chat y cómo va OBS (tasa de bits, fotogramas perdidos, fps, CPU), con un aviso si se cae el directo. OBS por su servidor WebSocket integrado; Twitch y YouTube con claves tuyas. Solo cifras: nunca nada de lo escrito en un chat.",
+    "de": "Für alle, die streamen oder aufnehmen, was die Kamera nicht zeigt: ein großes rotes LIVE oder AUFNAHME, quer durch den Raum lesbar, die Zeit auf Sendung und die Szene, Zuschauer auf Twitch und YouTube, wie viel im Chat los ist und wie es OBS geht (Bitrate, verlorene Frames, fps, CPU), mit einem Hinweis, wenn der Stream abbricht. OBS über seinen eingebauten WebSocket-Server, Twitch und YouTube mit eigenen Schlüsseln. Nur Zahlen: nie etwas, das in einem Chat geschrieben wurde.",
+    "zh-Hans": "给直播或录制的人看摄像头之外的信息：一个从房间另一头也能看清的红色“直播中”或“录制中”、已播时长和场景、Twitch 和 YouTube 的观众数、聊天节奏，以及 OBS 运行状况（码率、丢帧、帧率、CPU），直播中断时会提醒。OBS 通过其内置的 WebSocket 服务器连接，Twitch 和 YouTube 使用你自己的密钥。只显示数字，从不显示聊天内容。",
+    "zh-Hant": "給直播或錄製的人看攝影機之外的資訊：一個從房間另一頭也看得清楚的紅色「直播中」或「錄製中」、已播時長和場景、Twitch 和 YouTube 的觀眾數、聊天節奏，以及 OBS 運作狀況（位元率、掉格、影格率、CPU），直播中斷時會提醒。OBS 透過其內建的 WebSocket 伺服器連線，Twitch 和 YouTube 使用你自己的金鑰。只顯示數字，從不顯示聊天內容。"
+  },
+  "author": "Loksly",
+  "license": "MIT",
+  "homepage": "https://github.com/kiosko-lcd/kiosko-plugin-streaming#readme",
+  "repository": "https://github.com/kiosko-lcd/kiosko-plugin-streaming",
+  "icon": "radio",
+  "sdk": "^0.2.0",
+  "platforms": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "de",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "categories": [
+    "media"
+  ],
+  "tags": [
+    "streaming",
+    "obs",
+    "twitch",
+    "youtube",
+    "live",
+    "recording",
+    "on air",
+    "viewers",
+    "chat",
+    "bitrate"
+  ],
+  "permissions": {
+    "network": [
+      "user",
+      "lan",
+      "id.twitch.tv",
+      "api.twitch.tv",
+      "irc-ws.chat.twitch.tv",
+      "www.youtube.com",
+      "www.googleapis.com"
+    ]
+  },
+  "riskyOptions": [
+    {
+      "path": "streaming/obs: url",
+      "risk": [
+        "network"
+      ],
+      "secret": false
+    },
+    {
+      "path": "streaming/obs: password",
+      "risk": [],
+      "secret": true
+    },
+    {
+      "path": "streaming/twitch: clientSecret",
+      "risk": [],
+      "secret": true
+    },
+    {
+      "path": "streaming/youtube: apiKey",
+      "risk": [],
+      "secret": true
+    }
+  ],
+  "requires": [],
+  "optional": [],
+  "widgets": [
+    {
+      "type": "streaming/onair",
+      "name": {
+        "en": "On air light",
+        "es": "Piloto «en el aire»",
+        "de": "Auf-Sendung-Licht",
+        "zh-Hans": "直播指示灯",
+        "zh-Hant": "直播指示燈"
+      },
+      "description": {
+        "en": "A big red LIVE or REC, readable from across the room, while you stream or record: the time on air, the scene and the viewers beside it. Amber while the stream reconnects or the recording is paused. Dark off air.",
+        "es": "Un gran EN DIRECTO o GRABANDO en rojo, legible desde el otro lado de la habitación, mientras emites o grabas: al lado, el tiempo en el aire, la escena y los espectadores. Ámbar si el directo se reconecta o la grabación está en pausa. Apagado fuera del aire.",
+        "de": "Ein großes rotes LIVE oder AUFNAHME, quer durch den Raum lesbar, solange du streamst oder aufnimmst: daneben die Zeit auf Sendung, die Szene und die Zuschauer. Bernsteinfarben, wenn der Stream neu verbindet oder die Aufnahme pausiert. Dunkel, wenn nichts läuft.",
+        "zh-Hans": "直播或录制时，显示一个从房间另一头也能看清的红色“直播中”或“录制中”，旁边是已播时长、当前场景和观众数。直播重连或录制暂停时为琥珀色。不在直播时保持黑暗。",
+        "zh-Hant": "直播或錄製時，顯示一個從房間另一頭也看得清楚的紅色「直播中」或「錄製中」，旁邊是已播時長、目前場景和觀眾數。直播重新連線或錄製暫停時為琥珀色。不在直播時保持黑暗。"
+      },
+      "icon": "radio",
+      "category": "media",
+      "tags": [
+        "streaming",
+        "obs",
+        "twitch",
+        "youtube",
+        "live",
+        "recording",
+        "on air"
+      ],
+      "size": {
+        "min": {
+          "w": 120,
+          "h": 50
+        },
+        "preferred": {
+          "w": 480,
+          "h": 220
+        }
+      },
+      "chrome": "bare",
+      "sources": [
+        "streaming/obs",
+        "streaming/twitch",
+        "streaming/youtube"
+      ],
+      "options": {
+        "default": {
+          "from": "any"
+        },
+        "x-ui": {},
+        "type": "object",
+        "properties": {
+          "from": {
+            "title": "On air means",
+            "description": "Any: OBS (streaming or recording) or a channel live on Twitch or YouTube, whichever is set up in Settings → Data sources.",
+            "default": "any",
+            "x-ui": {
+              "label": {
+                "en": "On air means",
+                "es": "En el aire significa",
+                "de": "Auf Sendung heißt",
+                "zh-Hans": "“直播中”依据",
+                "zh-Hant": "「直播中」依據"
+              },
+              "help": {
+                "en": "Any: OBS (streaming or recording) or a channel live on Twitch or YouTube, whichever is set up in Settings → Data sources.",
+                "es": "Cualquiera: OBS (emitiendo o grabando) o un canal en directo en Twitch o YouTube, los que estén configurados en Ajustes → Fuentes de datos.",
+                "de": "Irgendeine: OBS (streamt oder nimmt auf) oder ein Kanal live auf Twitch oder YouTube, je nachdem, was unter Einstellungen → Datenquellen eingerichtet ist.",
+                "zh-Hans": "任意一个：OBS（直播或录制）或在 Twitch、YouTube 上直播的频道，以“设置 → 数据源”中已配置的为准。",
+                "zh-Hant": "任何一個：OBS（直播或錄製）或在 Twitch、YouTube 上直播的頻道，以「設定 → 資料來源」中已設定的為準。"
+              },
+              "labels": {
+                "any": {
+                  "en": "Any of them",
+                  "es": "Cualquiera de ellos",
+                  "de": "Irgendeine davon",
+                  "zh-Hans": "任意一个",
+                  "zh-Hant": "任何一個"
+                },
+                "obs": {
+                  "en": "OBS streaming or recording",
+                  "es": "OBS emitiendo o grabando",
+                  "de": "OBS streamt oder nimmt auf",
+                  "zh-Hans": "OBS 在直播或录制",
+                  "zh-Hant": "OBS 在直播或錄製"
+                },
+                "twitch": {
+                  "en": "The Twitch channel live",
+                  "es": "El canal de Twitch en directo",
+                  "de": "Der Twitch-Kanal live",
+                  "zh-Hans": "Twitch 频道在直播",
+                  "zh-Hant": "Twitch 頻道在直播"
+                },
+                "youtube": {
+                  "en": "The YouTube channel live",
+                  "es": "El canal de YouTube en directo",
+                  "de": "Der YouTube-Kanal live",
+                  "zh-Hans": "YouTube 频道在直播",
+                  "zh-Hant": "YouTube 頻道在直播"
+                }
+              }
+            },
+            "type": "string",
+            "enum": [
+              "any",
+              "obs",
+              "twitch",
+              "youtube"
+            ]
+          }
+        }
+      },
+      "screenshot": "docs/onair.png",
+      "animated": false,
+      "urgent": true
+    },
+    {
+      "type": "streaming/stats",
+      "name": {
+        "en": "Stream numbers",
+        "es": "Cifras del directo",
+        "de": "Stream-Zahlen",
+        "zh-Hans": "直播数据",
+        "zh-Hant": "直播數據"
+      },
+      "description": {
+        "en": "Viewers on Twitch and YouTube, separately and together, with the last two hours; messages a minute in the chat; and how OBS is doing: bitrate, dropped frames, fps, CPU. Amber and red by your thresholds. Never anything written in the chat.",
+        "es": "Espectadores en Twitch y YouTube, por separado y juntos, con las dos últimas horas; mensajes por minuto en el chat; y cómo va OBS: tasa de bits, fotogramas perdidos, fps, CPU. Ámbar y rojo según tus umbrales. Nunca nada de lo escrito en el chat.",
+        "de": "Zuschauer auf Twitch und YouTube, einzeln und zusammen, mit den letzten zwei Stunden; Nachrichten pro Minute im Chat; und wie es OBS geht: Bitrate, verlorene Frames, fps, CPU. Bernsteinfarben und rot nach deinen Schwellen. Nie etwas, das im Chat geschrieben wurde.",
+        "zh-Hans": "Twitch 和 YouTube 的观众数（分别和合计，并显示最近两小时）、聊天每分钟消息数，以及 OBS 运行状况：码率、丢帧、帧率、CPU。按你设定的阈值显示琥珀色和红色。从不显示聊天内容。",
+        "zh-Hant": "Twitch 和 YouTube 的觀眾數（分別和合計，並顯示最近兩小時）、聊天每分鐘訊息數，以及 OBS 運作狀況：位元率、掉格、影格率、CPU。依你設定的門檻顯示琥珀色和紅色。從不顯示聊天內容。"
+      },
+      "icon": "chart-no-axes-column",
+      "category": "media",
+      "tags": [
+        "streaming",
+        "obs",
+        "twitch",
+        "youtube",
+        "viewers",
+        "chat",
+        "bitrate"
+      ],
+      "size": {
+        "min": {
+          "w": 200,
+          "h": 100
+        },
+        "preferred": {
+          "w": 640,
+          "h": 300
+        }
+      },
+      "chrome": "card",
+      "sources": [
+        "streaming/obs",
+        "streaming/twitch",
+        "streaming/youtube"
+      ],
+      "options": {
+        "default": {
+          "showChat": true,
+          "showHealth": true,
+          "droppedWarn": 1,
+          "droppedAlert": 5,
+          "cpuWarn": 70,
+          "cpuAlert": 90
+        },
+        "x-ui": {},
+        "type": "object",
+        "properties": {
+          "showChat": {
+            "title": "Chat rate",
+            "description": "Messages a minute on Twitch. Only the count: never what was written.",
+            "default": true,
+            "x-ui": {
+              "label": {
+                "en": "Chat rate",
+                "es": "Ritmo del chat",
+                "de": "Chat-Tempo",
+                "zh-Hans": "聊天节奏",
+                "zh-Hant": "聊天節奏"
+              },
+              "help": {
+                "en": "Messages a minute on Twitch. Only the count: never what was written.",
+                "es": "Mensajes por minuto en Twitch. Solo la cuenta: nunca lo que se escribió.",
+                "de": "Nachrichten pro Minute auf Twitch. Nur die Zahl, nie der Inhalt.",
+                "zh-Hans": "Twitch 上每分钟的消息数。只显示数量，从不显示内容。",
+                "zh-Hant": "Twitch 上每分鐘的訊息數。只顯示數量，從不顯示內容。"
+              }
+            },
+            "type": "boolean"
+          },
+          "showHealth": {
+            "title": "How OBS is doing",
+            "description": "Bitrate, dropped frames, fps, CPU and frames skipped by the renderer and the encoder.",
+            "default": true,
+            "x-ui": {
+              "label": {
+                "en": "How OBS is doing",
+                "es": "Cómo va OBS",
+                "de": "Wie es OBS geht",
+                "zh-Hans": "OBS 运行状况",
+                "zh-Hant": "OBS 運作狀況"
+              },
+              "help": {
+                "en": "Bitrate, dropped frames, fps, CPU and frames skipped by the renderer and the encoder.",
+                "es": "Tasa de bits, fotogramas perdidos, fps, CPU y fotogramas que se saltan el render y el codificador.",
+                "de": "Bitrate, verlorene Frames, fps, CPU und vom Renderer und Encoder übersprungene Frames.",
+                "zh-Hans": "码率、丢帧、帧率、CPU，以及渲染和编码跳过的帧。",
+                "zh-Hant": "位元率、掉格、影格率、CPU，以及算繪和編碼跳過的影格。"
+              }
+            },
+            "type": "boolean"
+          },
+          "droppedWarn": {
+            "title": "Dropped frames: amber from",
+            "description": "Over the last minute; also for the frames the renderer and the encoder skip.",
+            "default": 1,
+            "x-ui": {
+              "label": {
+                "en": "Dropped frames: amber from",
+                "es": "Fotogramas perdidos: ámbar desde",
+                "de": "Verlorene Frames: bernsteinfarben ab",
+                "zh-Hans": "丢帧：琥珀色起点",
+                "zh-Hant": "掉格：琥珀色起點"
+              },
+              "help": {
+                "en": "Over the last minute; also for the frames the renderer and the encoder skip.",
+                "es": "En el último minuto; también para los que se saltan el render y el codificador.",
+                "de": "In der letzten Minute; auch für die von Renderer und Encoder übersprungenen.",
+                "zh-Hans": "按最近一分钟计算；也适用于渲染和编码跳过的帧。",
+                "zh-Hant": "按最近一分鐘計算；也適用於算繪和編碼跳過的影格。"
+              },
+              "unit": "%"
+            },
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "droppedAlert": {
+            "title": "Dropped frames: red from",
+            "default": 5,
+            "x-ui": {
+              "label": {
+                "en": "Dropped frames: red from",
+                "es": "Fotogramas perdidos: rojo desde",
+                "de": "Verlorene Frames: rot ab",
+                "zh-Hans": "丢帧：红色起点",
+                "zh-Hant": "掉格：紅色起點"
+              },
+              "unit": "%"
+            },
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "cpuWarn": {
+            "title": "CPU: amber from",
+            "default": 70,
+            "x-ui": {
+              "label": {
+                "en": "CPU: amber from",
+                "es": "CPU: ámbar desde",
+                "de": "CPU: bernsteinfarben ab",
+                "zh-Hans": "CPU：琥珀色起点",
+                "zh-Hant": "CPU：琥珀色起點"
+              },
+              "unit": "%"
+            },
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "cpuAlert": {
+            "title": "CPU: red from",
+            "default": 90,
+            "x-ui": {
+              "label": {
+                "en": "CPU: red from",
+                "es": "CPU: rojo desde",
+                "de": "CPU: rot ab",
+                "zh-Hans": "CPU：红色起点",
+                "zh-Hant": "CPU：紅色起點"
+              },
+              "unit": "%"
+            },
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          }
+        }
+      },
+      "screenshot": "docs/stats.png",
+      "animated": false,
+      "urgent": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "streaming/obs",
+      "name": {
+        "en": "OBS Studio",
+        "es": "OBS Studio",
+        "de": "OBS Studio",
+        "zh-Hans": "OBS Studio",
+        "zh-Hant": "OBS Studio"
+      },
+      "description": {
+        "en": "OBS over its built-in WebSocket server (OBS 28 and later): streaming, recording and since when, the scene on air, and how it is doing (bitrate, dropped frames, fps, CPU). OBS closed is fine: it waits for it.",
+        "es": "OBS por su servidor WebSocket integrado (OBS 28 y posteriores): si emite o graba y desde cuándo, la escena en el aire y cómo va (tasa de bits, fotogramas perdidos, fps, CPU). Con OBS cerrado no pasa nada: lo espera.",
+        "de": "OBS über seinen eingebauten WebSocket-Server (OBS 28 und neuer): ob es streamt oder aufnimmt und seit wann, die Szene auf Sendung und wie es läuft (Bitrate, verlorene Frames, fps, CPU). Ist OBS geschlossen, wartet es einfach.",
+        "zh-Hans": "通过 OBS 内置的 WebSocket 服务器（OBS 28 及以上）：是否在直播或录制、从何时开始、当前播出的场景，以及运行状况（码率、丢帧、帧率、CPU）。OBS 关着也没关系：它会等待。",
+        "zh-Hant": "透過 OBS 內建的 WebSocket 伺服器（OBS 28 及以上）：是否在直播或錄製、從何時開始、目前播出的場景，以及運作狀況（位元率、掉格、影格率、CPU）。OBS 關著也沒關係：它會等待。"
+      },
+      "polled": false,
+      "profiles": true,
+      "options": {
+        "default": {
+          "url": "",
+          "password": "",
+          "droppedWarn": 10,
+          "droppedAlert": 25
+        },
+        "x-ui": {},
+        "type": "object",
+        "properties": {
+          "url": {
+            "title": "Address",
+            "description": "Empty: OBS on this machine (ws://127.0.0.1:4455). For OBS on another computer, its address and port: ws://192.168.1.20:4455. In OBS, turn the server on in Tools → WebSocket Server Settings.",
+            "default": "",
+            "x-ui": {
+              "label": {
+                "en": "Address",
+                "es": "Dirección",
+                "de": "Adresse",
+                "zh-Hans": "地址",
+                "zh-Hant": "位址"
+              },
+              "help": {
+                "en": "Empty: OBS on this machine (ws://127.0.0.1:4455). For OBS on another computer, its address and port: ws://192.168.1.20:4455. In OBS, turn the server on in Tools → WebSocket Server Settings.",
+                "es": "Vacío: OBS en este equipo (ws://127.0.0.1:4455). Para OBS en otro ordenador, su dirección y puerto: ws://192.168.1.20:4455. En OBS, activa el servidor en Herramientas → Ajustes del servidor WebSocket.",
+                "de": "Leer: OBS auf diesem Rechner (ws://127.0.0.1:4455). Für OBS auf einem anderen Computer seine Adresse und sein Port: ws://192.168.1.20:4455. In OBS den Server unter Werkzeuge → WebSocket-Servereinstellungen einschalten.",
+                "zh-Hans": "留空：本机上的 OBS（ws://127.0.0.1:4455）。若 OBS 在另一台电脑上，填写其地址和端口：ws://192.168.1.20:4455。在 OBS 的“工具 → WebSocket 服务器设置”中开启服务器。",
+                "zh-Hant": "留空：本機上的 OBS（ws://127.0.0.1:4455）。若 OBS 在另一台電腦上，填寫其位址和連接埠：ws://192.168.1.20:4455。在 OBS 的「工具 → WebSocket 伺服器設定」中開啟伺服器。"
+              },
+              "placeholder": "ws://127.0.0.1:4455"
+            },
+            "x-risk": "network",
+            "type": "string"
+          },
+          "password": {
+            "title": "Server password",
+            "description": "OBS → Tools → WebSocket Server Settings → Show Connect Info. Empty if authentication is off there. Secret: leave it empty (or a placeholder such as \"<token>\"). Kiosko keeps the value it already has, or asks for it in the editor.",
+            "default": "",
+            "x-ui": {
+              "label": {
+                "en": "Server password",
+                "es": "Contraseña del servidor",
+                "de": "Server-Passwort",
+                "zh-Hans": "服务器密码",
+                "zh-Hant": "伺服器密碼"
+              },
+              "help": {
+                "en": "OBS → Tools → WebSocket Server Settings → Show Connect Info. Empty if authentication is off there.",
+                "es": "OBS → Herramientas → Ajustes del servidor WebSocket → Mostrar información de conexión. Vacía si ahí está desactivada la autenticación.",
+                "de": "OBS → Werkzeuge → WebSocket-Servereinstellungen → Verbindungsinformationen anzeigen. Leer, wenn die Authentifizierung dort aus ist.",
+                "zh-Hans": "OBS → 工具 → WebSocket 服务器设置 → 显示连接信息。若那里关闭了身份验证则留空。",
+                "zh-Hant": "OBS → 工具 → WebSocket 伺服器設定 → 顯示連線資訊。若那裡關閉了身分驗證則留空。"
+              },
+              "secret": true
+            },
+            "x-secret": true,
+            "type": "string"
+          },
+          "droppedWarn": {
+            "title": "Amber alert when dropping frames from",
+            "description": "A full-screen alert, once a stream, when more than this share of frames was dropped over the last minute (the network can't keep up). 0: never.",
+            "default": 10,
+            "x-ui": {
+              "label": {
+                "en": "Amber alert when dropping frames from",
+                "es": "Aviso ámbar si se pierden fotogramas desde",
+                "de": "Gelber Hinweis bei verlorenen Frames ab",
+                "zh-Hans": "丢帧琥珀色提醒起点",
+                "zh-Hant": "掉格琥珀色提醒起點"
+              },
+              "help": {
+                "en": "A full-screen alert, once a stream, when more than this share of frames was dropped over the last minute (the network can't keep up). 0: never.",
+                "es": "Un aviso a pantalla completa, una vez por directo, cuando en el último minuto se pierde más que este porcentaje de fotogramas (la red no da abasto). 0: nunca.",
+                "de": "Ein Vollbild-Hinweis, einmal pro Stream, wenn in der letzten Minute mehr als dieser Anteil der Frames verloren ging (das Netz kommt nicht hinterher). 0: nie.",
+                "zh-Hans": "当最近一分钟内丢帧比例超过此值（网络跟不上）时，全屏提醒，每次直播一次。0：从不。",
+                "zh-Hant": "當最近一分鐘內掉格比例超過此值（網路跟不上）時，全螢幕提醒，每次直播一次。0：從不。"
+              },
+              "unit": "%"
+            },
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "droppedAlert": {
+            "title": "Red alert when dropping frames from",
+            "description": "The same, in red: the stream is barely watchable. 0: never.",
+            "default": 25,
+            "x-ui": {
+              "label": {
+                "en": "Red alert when dropping frames from",
+                "es": "Aviso rojo si se pierden fotogramas desde",
+                "de": "Roter Hinweis bei verlorenen Frames ab",
+                "zh-Hans": "丢帧红色提醒起点",
+                "zh-Hant": "掉格紅色提醒起點"
+              },
+              "help": {
+                "en": "The same, in red: the stream is barely watchable. 0: never.",
+                "es": "Lo mismo, en rojo: el directo apenas se puede ver. 0: nunca.",
+                "de": "Dasselbe in Rot: der Stream ist kaum noch anzusehen. 0: nie.",
+                "zh-Hans": "同上，红色：直播几乎无法观看。0：从不。",
+                "zh-Hant": "同上，紅色：直播幾乎無法觀看。0：從不。"
+              },
+              "unit": "%"
+            },
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          }
+        }
+      }
+    },
+    {
+      "type": "streaming/twitch",
+      "name": {
+        "en": "Twitch",
+        "es": "Twitch",
+        "de": "Twitch",
+        "zh-Hans": "Twitch",
+        "zh-Hant": "Twitch"
+      },
+      "description": {
+        "en": "A Twitch channel: live or not, its title, category and viewers (with an application of yours), and how busy its chat is, counted anonymously.",
+        "es": "Un canal de Twitch: si está en directo, su título, categoría y espectadores (con una aplicación tuya), y el ritmo de su chat, contado de forma anónima.",
+        "de": "Ein Twitch-Kanal: ob er live ist, Titel, Kategorie und Zuschauer (mit einer eigenen Anwendung), und wie viel im Chat los ist, anonym gezählt.",
+        "zh-Hans": "一个 Twitch 频道：是否在直播、标题、分类和观众数（需要你自己的应用），以及匿名统计的聊天活跃度。",
+        "zh-Hant": "一個 Twitch 頻道：是否在直播、標題、分類和觀眾數（需要你自己的應用程式），以及匿名統計的聊天活躍度。"
+      },
+      "polled": false,
+      "profiles": true,
+      "options": {
+        "default": {
+          "channel": "",
+          "clientId": "",
+          "clientSecret": "",
+          "countChat": true
+        },
+        "x-ui": {},
+        "type": "object",
+        "properties": {
+          "channel": {
+            "title": "Channel",
+            "description": "Its name, or its address (twitch.tv/…).",
+            "default": "",
+            "x-ui": {
+              "label": {
+                "en": "Channel",
+                "es": "Canal",
+                "de": "Kanal",
+                "zh-Hans": "频道",
+                "zh-Hant": "頻道"
+              },
+              "help": {
+                "en": "Its name, or its address (twitch.tv/…).",
+                "es": "Su nombre, o su dirección (twitch.tv/…).",
+                "de": "Sein Name oder seine Adresse (twitch.tv/…).",
+                "zh-Hans": "频道名称或地址（twitch.tv/…）。",
+                "zh-Hant": "頻道名稱或位址（twitch.tv/…）。"
+              },
+              "placeholder": "your_channel"
+            },
+            "type": "string"
+          },
+          "clientId": {
+            "title": "Client ID",
+            "description": "Of an application of yours at dev.twitch.tv/console → Register Your Application (any name; OAuth redirect http://localhost; category Other; Confidential). Without it, only the chat is counted.",
+            "default": "",
+            "x-ui": {
+              "label": {
+                "en": "Client ID",
+                "es": "Client ID",
+                "de": "Client-ID",
+                "zh-Hans": "客户端 ID",
+                "zh-Hant": "用戶端 ID"
+              },
+              "help": {
+                "en": "Of an application of yours at dev.twitch.tv/console → Register Your Application (any name; OAuth redirect http://localhost; category Other; Confidential). Without it, only the chat is counted.",
+                "es": "De una aplicación tuya en dev.twitch.tv/console → Register Your Application (cualquier nombre; redirección OAuth http://localhost; categoría Other; Confidential). Sin ella solo se cuenta el chat.",
+                "de": "Einer eigenen Anwendung unter dev.twitch.tv/console → Register Your Application (beliebiger Name; OAuth-Weiterleitung http://localhost; Kategorie Other; Confidential). Ohne sie wird nur der Chat gezählt.",
+                "zh-Hans": "你在 dev.twitch.tv/console 上注册的应用（Register Your Application：任意名称；OAuth 重定向 http://localhost；类别 Other；Confidential）。不填则只统计聊天。",
+                "zh-Hant": "你在 dev.twitch.tv/console 上註冊的應用程式（Register Your Application：任意名稱；OAuth 重新導向 http://localhost；類別 Other；Confidential）。不填則只統計聊天。"
+              }
+            },
+            "type": "string"
+          },
+          "clientSecret": {
+            "title": "Client secret",
+            "description": "The same application's secret (New Secret). It never leaves this machine but to Twitch. Secret: leave it empty (or a placeholder such as \"<token>\"). Kiosko keeps the value it already has, or asks for it in the editor.",
+            "default": "",
+            "x-ui": {
+              "label": {
+                "en": "Client secret",
+                "es": "Client secret",
+                "de": "Client-Secret",
+                "zh-Hans": "客户端密钥",
+                "zh-Hant": "用戶端密碼"
+              },
+              "help": {
+                "en": "The same application's secret (New Secret). It never leaves this machine but to Twitch.",
+                "es": "El secreto de esa aplicación (New Secret). Solo sale de este equipo hacia Twitch.",
+                "de": "Das Secret derselben Anwendung (New Secret). Es verlässt diesen Rechner nur in Richtung Twitch.",
+                "zh-Hans": "同一应用的密钥（New Secret）。它只会发送给 Twitch。",
+                "zh-Hant": "同一應用程式的密碼（New Secret）。它只會傳給 Twitch。"
+              },
+              "secret": true
+            },
+            "x-secret": true,
+            "type": "string"
+          },
+          "countChat": {
+            "title": "Count chat messages",
+            "description": "Messages a minute, read anonymously while the channel is live. What they say is never kept nor shown.",
+            "default": true,
+            "x-ui": {
+              "label": {
+                "en": "Count chat messages",
+                "es": "Contar los mensajes del chat",
+                "de": "Chatnachrichten zählen",
+                "zh-Hans": "统计聊天消息",
+                "zh-Hant": "統計聊天訊息"
+              },
+              "help": {
+                "en": "Messages a minute, read anonymously while the channel is live. What they say is never kept nor shown.",
+                "es": "Mensajes por minuto, leídos de forma anónima mientras el canal está en directo. Lo que dicen nunca se guarda ni se muestra.",
+                "de": "Nachrichten pro Minute, anonym gelesen, solange der Kanal live ist. Was darin steht, wird nie gespeichert oder angezeigt.",
+                "zh-Hans": "频道直播时匿名读取的每分钟消息数。消息内容从不保存，也不显示。",
+                "zh-Hant": "頻道直播時匿名讀取的每分鐘訊息數。訊息內容從不儲存，也不顯示。"
+              }
+            },
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    {
+      "type": "streaming/youtube",
+      "name": {
+        "en": "YouTube Live",
+        "es": "YouTube en directo",
+        "de": "YouTube Live",
+        "zh-Hans": "YouTube 直播",
+        "zh-Hant": "YouTube 直播"
+      },
+      "description": {
+        "en": "A YouTube channel: live or not, since when and how many are watching, a stream scheduled, and its subscribers. Its public feed, and a Data API key of yours.",
+        "es": "Un canal de YouTube: si está en directo, desde cuándo y cuántos lo ven, un directo programado y sus suscriptores. Su feed público y una clave tuya de la Data API.",
+        "de": "Ein YouTube-Kanal: ob er live ist, seit wann und wie viele zuschauen, ein geplanter Stream und seine Abonnenten. Sein öffentlicher Feed und ein eigener Data-API-Schlüssel.",
+        "zh-Hans": "一个 YouTube 频道：是否在直播、从何时开始、多少人在看、预定的直播以及订阅人数。使用其公开 feed 和你自己的 Data API 密钥。",
+        "zh-Hant": "一個 YouTube 頻道：是否在直播、從何時開始、多少人在看、預定的直播以及訂閱人數。使用其公開 feed 和你自己的 Data API 金鑰。"
+      },
+      "polled": true,
+      "intervalMs": 60000,
+      "profiles": true,
+      "options": {
+        "default": {
+          "channel": "",
+          "apiKey": ""
+        },
+        "x-ui": {},
+        "type": "object",
+        "properties": {
+          "channel": {
+            "title": "Channel",
+            "description": "Its @handle, its id (UC…) or its address. A handle needs the API key to be found.",
+            "default": "",
+            "x-ui": {
+              "label": {
+                "en": "Channel",
+                "es": "Canal",
+                "de": "Kanal",
+                "zh-Hans": "频道",
+                "zh-Hant": "頻道"
+              },
+              "help": {
+                "en": "Its @handle, its id (UC…) or its address. A handle needs the API key to be found.",
+                "es": "Su @identificador, su id (UC…) o su dirección. Un @identificador necesita la clave de la API para encontrarlo.",
+                "de": "Sein @Handle, seine ID (UC…) oder seine Adresse. Ein Handle braucht den API-Schlüssel, um gefunden zu werden.",
+                "zh-Hans": "频道的 @标识名、ID（UC…）或地址。@标识名需要 API 密钥才能查到。",
+                "zh-Hant": "頻道的 @帳號代碼、ID（UC…）或位址。@帳號代碼需要 API 金鑰才能查到。"
+              },
+              "placeholder": "@your_channel"
+            },
+            "type": "string"
+          },
+          "apiKey": {
+            "title": "API key",
+            "description": "A YouTube Data API v3 key from console.cloud.google.com (APIs & Services → Credentials; restrict it to that API). Without it Kiosko can't tell whether the channel is live. About 1,600 of the 10,000 daily units. Secret: leave it empty (or a placeholder such as \"<token>\"). Kiosko keeps the value it already has, or asks for it in the editor.",
+            "default": "",
+            "x-ui": {
+              "label": {
+                "en": "API key",
+                "es": "Clave de la API",
+                "de": "API-Schlüssel",
+                "zh-Hans": "API 密钥",
+                "zh-Hant": "API 金鑰"
+              },
+              "help": {
+                "en": "A YouTube Data API v3 key from console.cloud.google.com (APIs & Services → Credentials; restrict it to that API). Without it Kiosko can't tell whether the channel is live. About 1,600 of the 10,000 daily units.",
+                "es": "Una clave de YouTube Data API v3 de console.cloud.google.com (APIs y servicios → Credenciales; restríngela a esa API). Sin ella Kiosko no sabe si el canal está en directo. Unas 1600 de las 10 000 unidades diarias.",
+                "de": "Ein Schlüssel für die YouTube Data API v3 von console.cloud.google.com (APIs & Dienste → Anmeldedaten; auf diese API beschränken). Ohne ihn weiß Kiosko nicht, ob der Kanal live ist. Etwa 1600 der 10 000 Einheiten pro Tag.",
+                "zh-Hans": "来自 console.cloud.google.com 的 YouTube Data API v3 密钥（API 和服务 → 凭据；限制为该 API）。没有它 Kiosko 无法判断频道是否在直播。每天约用 10000 个配额单位中的 1600 个。",
+                "zh-Hant": "來自 console.cloud.google.com 的 YouTube Data API v3 金鑰（API 和服務 → 憑證；限制為該 API）。沒有它 Kiosko 無法判斷頻道是否在直播。每天約用 10000 個配額單位中的 1600 個。"
+              },
+              "secret": true
+            },
+            "x-secret": true,
+            "type": "string"
+          }
+        }
+      }
+    }
+  ],
+  "interludes": [],
+  "templates": [
+    {
+      "id": "live",
+      "name": {
+        "en": "On air",
+        "es": "En el aire",
+        "de": "Auf Sendung",
+        "zh-Hans": "直播中",
+        "zh-Hant": "直播中"
+      },
+      "icon": "radio",
+      "widgets": [
+        "streaming/onair",
+        "streaming/stats"
+      ],
+      "layouts": [
+        "wide",
+        "square",
+        "tall"
+      ]
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kiosko-lcd/kiosko-plugin-streaming/issues",
+    "docs": "https://github.com/kiosko-lcd/kiosko-plugin-streaming#readme"
+  },
+  "resources": {
+    "memoryMb": 30,
+    "cpu": "low"
+  }
+}

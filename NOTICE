@@ -1,0 +1,19 @@
+kiosko-plugin-streaming
+Copyright (c) Loksly. MIT licence (see LICENSE).
+
+It talks to OBS Studio's built-in obs-websocket server (protocol 5, as
+https://github.com/obsproject/obs-websocket documents it), Twitch's Helix
+API and chat, and YouTube's public feeds and Data API; it contains no code
+of theirs.
+
+The test fixtures in src/fixtures:
+- obs/session.json: what a real OBS Studio 30.0.2 (obs-websocket 5.3.4)
+  said, recorded by scripts/capture-obs.ts from the containers
+  scripts/e2e.sh starts: a colour source in two scenes, streamed to a local
+  MediaMTX. Nothing of anyone's.
+- twitch/mock-api.json: answers of the official Twitch CLI's mock API
+  (https://github.com/twitchdev/twitch-cli), whose users and streams it
+  generates itself; the token's value is replaced.
+- youtube/feed.xml: five entries of NASA's public channel feed, fetched by
+  scripts/capture-youtube.ts. The other files there are written by hand in
+  the shape the YouTube Data API documents.
