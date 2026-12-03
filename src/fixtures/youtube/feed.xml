@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCLA_DiR1FfKNvjuUpBHmylQ"/>
+ <id>yt:channel:LA_DiR1FfKNvjuUpBHmylQ</id>
+ <yt:channelId>LA_DiR1FfKNvjuUpBHmylQ</yt:channelId>
+ <title>NASA</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ"/>
+ <author>
+  <name>NASA</name>
+  <uri>https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ</uri>
+ </author>
+ <published>2008-06-03T18:44:30+00:00</published>
+ <entry>
+  <id>yt:video:sdqmf-ZuWJ4</id>
+  <yt:videoId>sdqmf-ZuWJ4</yt:videoId>
+  <yt:channelId>UCLA_DiR1FfKNvjuUpBHmylQ</yt:channelId>
+  <title>First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=sdqmf-ZuWJ4"/>
+  <author>
+   <name>NASA</name>
+   <uri>https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ</uri>
+  </author>
+  <published>2026-12-01T22:03:24+00:00</published>
+  <updated>2026-12-02T18:28:40+00:00</updated>
+  <media:group>
+   <media:title>First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)</media:title>
+   <media:content url="https://www.youtube.com/v/sdqmf-ZuWJ4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sdqmf-ZuWJ4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>We're sharing the first images from our newest space telescope. Come watch with us.
+
+NASA's Nancy Grace Roman Space Telescope lifted off on Aug. 30, 2026, to capture deep, panoramic, never-before-seen views of the universe and explore the mysteries of dark energy, dark matter, and worlds outside our solar system.
+
+We're releasing Roman's first images during a livestream from the American Geophysical Union (AGU) Annual Meeting in San Francisco.
+
+Learn more about the images (after they're unveiled) at https://www.nasa.gov/RomanFirstImages/.
+Learn more about our Roman Space Telescope at https://www.nasa.gov/roman.</media:description>
+   <media:community>
+    <media:starRating count="27" average="5.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:OcSLIfTf4uY</id>
+  <yt:videoId>OcSLIfTf4uY</yt:videoId>
+  <yt:channelId>UCLA_DiR1FfKNvjuUpBHmylQ</yt:channelId>
+  <title>NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=OcSLIfTf4uY"/>
+  <author>
+   <name>NASA</name>
+   <uri>https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ</uri>
+  </author>
+  <published>2026-12-01T08:06:31+00:00</published>
+  <updated>2026-12-01T09:10:58+00:00</updated>
+  <media:group>
+   <media:title>NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture</media:title>
+   <media:content url="https://www.youtube.com/v/OcSLIfTf4uY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/OcSLIfTf4uY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>After a successful Nov. 29 launch from Cape Canaveral Space Force Station in Florida, the Northrop Grumman Cygnus XL spacecraft will arrive at the International Space Station. NASA astronauts Jessica Watkins and Luke Delaney will capture the spacecraft with the Canadarm2 robotic arm around 2:35 a.m. EST (0735 UTC).
+
+The spacecraft is filled with about 11,000 pounds of cargo, including experiments to improve drug delivery for cancer and osteoarthritis, predict cancer spread, and advance treatments for muscle loss.
+
+Stay up-to-date with space station activities: https://www.nasa.gov/blogs/spacestation/</media:description>
+   <media:community>
+    <media:starRating count="1138" average="5.00" min="1" max="5"/>
+    <media:statistics views="71008"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:p60kliiJUTs</id>
+  <yt:videoId>p60kliiJUTs</yt:videoId>
+  <yt:channelId>UCLA_DiR1FfKNvjuUpBHmylQ</yt:channelId>
+  <title>NASA's Northrop Grumman Commercial Resupply Services 25 Launch</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=p60kliiJUTs"/>
+  <author>
+   <name>NASA</name>
+   <uri>https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ</uri>
+  </author>
+  <published>2026-11-29T16:18:14+00:00</published>
+  <updated>2026-12-02T01:02:59+00:00</updated>
+  <media:group>
+   <media:title>NASA's Northrop Grumman Commercial Resupply Services 25 Launch</media:title>
+   <media:content url="https://www.youtube.com/v/p60kliiJUTs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/p60kliiJUTs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>We're bringing the holidays to the International Space Station!
+
+NASA, Northrop Grumman, and SpaceX are targeting no earlier than 10:47 a.m. EST (1547 UTC), Sunday, Nov. 29, for the next launch delivering science investigations, supplies, and equipment to the orbiting laboratory. 
+
+Northrop Grumman's Cygnus XL spacecraft, lifting off from Cape Canaveral Space Force Station in Florida atop a SpaceX Falcon 9 rocket, will also carry fresh fruit, holiday cookies, and kits for making pizza, tacos and gingerbread houses.
+
+The uncrewed Cygnus XL is scheduled to dock with the station on Tuesday, Dec. 1. Learn more about the timeline and the mission: https://go.nasa.gov/4eI0RBH</media:description>
+   <media:community>
+    <media:starRating count="1588" average="5.00" min="1" max="5"/>
+    <media:statistics views="96799"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:nCJQZHBkSsU</id>
+  <yt:videoId>nCJQZHBkSsU</yt:videoId>
+  <yt:channelId>UCLA_DiR1FfKNvjuUpBHmylQ</yt:channelId>
+  <title>Progress 97 Cargo Ship Docking</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=nCJQZHBkSsU"/>
+  <author>
+   <name>NASA</name>
+   <uri>https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ</uri>
+  </author>
+  <published>2026-11-26T12:19:12+00:00</published>
+  <updated>2026-11-29T20:31:27+00:00</updated>
+  <media:group>
+   <media:title>Progress 97 Cargo Ship Docking</media:title>
+   <media:content url="https://www.youtube.com/v/nCJQZHBkSsU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nCJQZHBkSsU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Watch the unpiloted Roscosmos Progress 97 resupply spacecraft approach the International Space Station after a two-day journey. The spacecraft will autonomously dock at 7:11 a.m. EST (1211 UTC).
+
+For more than 25 years, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge and making research breakthroughs that aren’t possible on Earth.
+
+The space station helps NASA understand and overcome the challenges of human spaceflight, expand commercial opportunities in low Earth orbit, and build on the foundation for long-duration missions to the Moon, as part of the Artemis program, and to Mars.
+
+Learn more about the International Space Station, its research, and crew at: https://www.nasa.gov/station</media:description>
+   <media:community>
+    <media:starRating count="1141" average="5.00" min="1" max="5"/>
+    <media:statistics views="69675"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LwQMevphh10</id>
+  <yt:videoId>LwQMevphh10</yt:videoId>
+  <yt:channelId>UCLA_DiR1FfKNvjuUpBHmylQ</yt:channelId>
+  <title>Progress 97 Cargo Ship Launch</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=LwQMevphh10"/>
+  <author>
+   <name>NASA</name>
+   <uri>https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ</uri>
+  </author>
+  <published>2026-11-24T10:34:48+00:00</published>
+  <updated>2026-11-27T22:22:37+00:00</updated>
+  <media:group>
+   <media:title>Progress 97 Cargo Ship Launch</media:title>
+   <media:content url="https://www.youtube.com/v/LwQMevphh10?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LwQMevphh10/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A spacecraft carrying food, fuel, and supplies is launching to the International Space Station. Watch along with us!
+
+The unpiloted Progress 97 resupply spacecraft is scheduled to lift off at 5:17 a.m. EST (1017 UTC) on Tuesday, Nov. 24, on a Soyuz rocket from the Baikonur Cosmodrome in Kazakhstan. After liftoff, Progress 97 will travel to the station, a trip that is scheduled to take two days. Once there, it will dock autonomously to the orbiting laboratory. 
+
+For more than 25 years, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge and making research breakthroughs that aren’t possible on Earth. 
+
+The space station helps NASA understand and overcome the challenges of human spaceflight, expand commercial opportunities in low Earth orbit, and build on the foundation for long-duration missions to the Moon, as part of the Artemis program, and to Mars. 
+ 
+Learn more about the International Space Station, its research, and crew at: https://www.nasa.gov/station</media:description>
+   <media:community>
+    <media:starRating count="1213" average="5.00" min="1" max="5"/>
+    <media:statistics views="71786"/>
+   </media:community>
+  </media:group>
+ </entry>
+ </feed>

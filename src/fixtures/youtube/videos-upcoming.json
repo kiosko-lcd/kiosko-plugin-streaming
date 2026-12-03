@@ -1,0 +1,75 @@
+{
+ "_note": "Written by hand in the shape the YouTube Data API v3 documents (https://developers.google.com/youtube/v3/docs/videos#resource), for the videos of feed.xml: there is no key where the plugin was made.",
+ "kind": "youtube#videoListResponse",
+ "etag": "x",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "a",
+   "id": "sdqmf-ZuWJ4",
+   "snippet": {
+    "publishedAt": "2026-12-01T22:03:24Z",
+    "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+    "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+    "liveBroadcastContent": "upcoming"
+   },
+   "liveStreamingDetails": {
+    "scheduledStartTime": "2026-12-03T18:00:00Z",
+    "activeLiveChatId": "KicK"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "b",
+   "id": "OcSLIfTf4uY",
+   "snippet": {
+    "publishedAt": "2026-11-30T15:00:00Z",
+    "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+    "title": "An earlier video",
+    "liveBroadcastContent": "none"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "b",
+   "id": "p60kliiJUTs",
+   "snippet": {
+    "publishedAt": "2026-11-30T15:00:00Z",
+    "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+    "title": "An earlier video",
+    "liveBroadcastContent": "none"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "b",
+   "id": "nCJQZHBkSsU",
+   "snippet": {
+    "publishedAt": "2026-11-30T15:00:00Z",
+    "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+    "title": "An earlier video",
+    "liveBroadcastContent": "none"
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "c",
+   "id": "LwQMevphh10",
+   "snippet": {
+    "publishedAt": "2026-11-28T15:00:00Z",
+    "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+    "title": "A stream that ended",
+    "liveBroadcastContent": "none"
+   },
+   "liveStreamingDetails": {
+    "actualStartTime": "2026-11-28T15:00:05Z",
+    "actualEndTime": "2026-11-28T16:31:40Z",
+    "scheduledStartTime": "2026-11-28T15:00:00Z"
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 5,
+  "resultsPerPage": 5
+ }
+}

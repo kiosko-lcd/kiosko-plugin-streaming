@@ -1,0 +1,24 @@
+{
+ "_note": "Written by hand in the shape the YouTube Data API v3 documents (https://developers.google.com/youtube/v3/docs/channels#resource), for the videos of feed.xml: there is no key where the plugin was made.",
+ "kind": "youtube#channelListResponse",
+ "items": [
+  {
+   "kind": "youtube#channel",
+   "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+   "snippet": {
+    "title": "NASA",
+    "customUrl": "@nasa"
+   },
+   "statistics": {
+    "viewCount": "1000000000",
+    "subscriberCount": "13400000",
+    "hiddenSubscriberCount": false,
+    "videoCount": "9000"
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 1,
+  "resultsPerPage": 5
+ }
+}

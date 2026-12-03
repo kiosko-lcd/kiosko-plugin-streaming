@@ -1,0 +1,7 @@
+{"name":"Kiosko","current_scene":"Gameplay","current_program_scene":"Gameplay","scene_order":[{"name":"Gameplay"},{"name":"Starting soon"}],
+ "sources":[
+  {"id":"scene","versioned_id":"scene","name":"Gameplay","uuid":"7b9f6c2e-0000-4000-8000-000000000001","settings":{"items":[{"name":"Colour","source_uuid":"7b9f6c2e-0000-4000-8000-000000000003","visible":true,"id":1}],"id_counter":1},"mixers":0},
+  {"id":"scene","versioned_id":"scene","name":"Starting soon","uuid":"7b9f6c2e-0000-4000-8000-000000000002","settings":{"items":[],"id_counter":0},"mixers":0},
+  {"id":"color_source","versioned_id":"color_source_v3","name":"Colour","uuid":"7b9f6c2e-0000-4000-8000-000000000003","settings":{"color":4283782485,"width":640,"height":360},"mixers":0}
+ ],
+ "transitions":[],"current_transition":"Fade","transition_duration":300}
